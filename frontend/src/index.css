@@ -1,0 +1,201 @@
+@import "tailwindcss";
+
+/* ============================================
+   Electoral Knowledge Management System
+   Design Tokens & Global Styles
+   ============================================ */
+
+@theme {
+  /* --- Primary: Deep Navy --- */
+  --color-navy-50: #eff3ff;
+  --color-navy-100: #dae3ff;
+  --color-navy-200: #bcceff;
+  --color-navy-300: #8eafff;
+  --color-navy-400: #5983ff;
+  --color-navy-500: #3460fc;
+  --color-navy-600: #1e3ef1;
+  --color-navy-700: #162cde;
+  --color-navy-800: #1e3a8a;
+  --color-navy-900: #1a2e6e;
+  --color-navy-950: #121d45;
+
+  /* --- Secondary: Slate Grey --- */
+  --color-slate-50: #f8fafc;
+  --color-slate-100: #f1f5f9;
+  --color-slate-200: #e2e8f0;
+  --color-slate-300: #cbd5e1;
+  --color-slate-400: #94a3b8;
+  --color-slate-500: #64748b;
+  --color-slate-600: #475569;
+  --color-slate-700: #334155;
+  --color-slate-800: #1e293b;
+  --color-slate-900: #0f172a;
+
+  /* --- Functional --- */
+  --color-surface: #f8fafc;
+  --color-surface-card: #ffffff;
+  --color-surface-elevated: #f1f5f9;
+  --color-border: #e2e8f0;
+  --color-border-strong: #cbd5e1;
+  --color-success: #166534;
+  --color-success-light: #dcfce7;
+  --color-warning: #854d0e;
+  --color-warning-light: #fef9c3;
+
+  /* --- Typography --- */
+  --font-family-base: 'Cairo', 'IBM Plex Sans Arabic', sans-serif;
+
+  /* --- Spacing --- */
+  --sidebar-width: 260px;
+}
+
+/* ============================================
+   Base Styles
+   ============================================ */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-family: var(--font-family-base);
+  direction: rtl;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--color-surface);
+  color: var(--color-slate-800);
+  font-size: 15px;
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ============================================
+   Scrollbar (Restrained, Professional)
+   ============================================ */
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-slate-300);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-slate-400);
+}
+
+/* ============================================
+   Markdown Prose Styling
+   ============================================ */
+
+.prose-electoral {
+  font-family: var(--font-family-base);
+  line-height: 1.85;
+  color: var(--color-slate-800);
+  font-size: 15px;
+}
+
+.prose-electoral h1,
+.prose-electoral h2,
+.prose-electoral h3,
+.prose-electoral h4 {
+  color: var(--color-navy-800);
+  font-weight: 700;
+  margin-top: 1.25em;
+  margin-bottom: 0.5em;
+  line-height: 1.4;
+}
+
+.prose-electoral h1 { font-size: 1.5em; }
+.prose-electoral h2 { font-size: 1.25em; }
+.prose-electoral h3 { font-size: 1.1em; }
+
+.prose-electoral p {
+  margin-bottom: 0.75em;
+}
+
+.prose-electoral ul,
+.prose-electoral ol {
+  padding-inline-start: 1.5em;
+  margin-bottom: 0.75em;
+}
+
+.prose-electoral li {
+  margin-bottom: 0.35em;
+}
+
+.prose-electoral strong {
+  color: var(--color-navy-900);
+  font-weight: 700;
+}
+
+.prose-electoral blockquote {
+  border-inline-start: 3px solid var(--color-navy-800);
+  padding-inline-start: 1em;
+  margin-inline-start: 0;
+  color: var(--color-slate-600);
+  font-style: normal;
+}
+
+.prose-electoral code {
+  background: var(--color-surface-elevated);
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+  padding: 0.15em 0.35em;
+  font-size: 0.9em;
+}
+
+.prose-electoral pre {
+  background: var(--color-slate-900);
+  color: #e2e8f0;
+  border-radius: 6px;
+  padding: 1em;
+  overflow-x: auto;
+  direction: ltr;
+  text-align: left;
+}
+
+.prose-electoral pre code {
+  background: transparent;
+  border: none;
+  padding: 0;
+  color: inherit;
+}
+
+.prose-electoral table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 1em;
+}
+
+.prose-electoral th,
+.prose-electoral td {
+  border: 1px solid var(--color-border);
+  padding: 0.5em 0.75em;
+  text-align: start;
+}
+
+.prose-electoral th {
+  background: var(--color-surface-elevated);
+  font-weight: 600;
+  color: var(--color-navy-800);
+}
+
+/* ============================================
+   Transitions
+   ============================================ */
+
+.transition-default {
+  transition: all 0.15s ease;
+}
