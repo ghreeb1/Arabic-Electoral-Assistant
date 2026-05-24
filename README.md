@@ -135,18 +135,6 @@ A full-stack application combining Python backend services with a React frontend
 - Changes automatically reload with Vite's HMR
 - Lint code with `npm run lint`
 
-## Security
-
- **Important**: Never commit `.env` files containing API keys and secrets to version control. Use `.env.example` to share configuration templates with placeholder values.
-
-## License
-
-[Add your license information here]
-
-## Contributing
-
-[Add contribution guidelines here]
-
 ## Support
 
 For issues and questions, please open an issue on GitHub.
